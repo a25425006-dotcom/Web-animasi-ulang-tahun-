@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday!</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #ffe0f0, #fff6fa);
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Comic Sans MS', cursive;
+    }
+
+    .happy-text {
+      position: absolute;
+      top: 50px;
+      font-size: 50px;
+      font-weight: bold;
+      color: #ff3399;
+      animation: slideIn 3s ease-out forwards;
+      left: -100%;
+    }
+
+    @keyframes slideIn {
+      to {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+    }
+
+    .cake-part {
+      width: 200px;
+      height: 80px;
+      background: pink;
+      border: 4px solid #cc3366;
+      border-radius: 10px;
+      margin: 5px auto;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    #bottom {
+      top: -100px;
+      animation: drop1 1s ease-out forwards;
+    }
+
+    #middle {
+      top: -100px;
+      animation: drop2 1s ease-out 1s forwards;
+    }
+
+    #top {
+      top: -100px;
+      animation: drop3 1s ease-out 2s forwards;
+    }
+
+    @keyframes drop1 {
+      to { top: 280px; }
+    }
+
+    @keyframes drop2 {
+      to { top: 200px; }
+    }
+
+    @keyframes drop3 {
+      to { top: 120px; }
+    }
+
+    .candle {
+      width: 10px;
+      height: 30px;
+      background: #ff4d4d;
+      margin: 0 auto;
+      position: absolute;
+      left: 50%;
+      top: 90px;
+      transform: translateX(-50%);
+      opacity: 0;
+      animation: showCandle 1s ease-out 3s forwards;
+    }
+
+    .flame {
+      width: 10px;
+      height: 10px;
+      background: yellow;
+      border-radius: 50%;
+      position: absolute;
+      top: -10px;
+      left: 0;
+      animation: flicker 1s infinite alternate;
+    }
+
+    @keyframes showCandle {
+      to { opacity: 1; }
+    }
+
+    @keyframes flicker {
+      0% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(1.2); opacity: 0.8; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="happy-text">🎉 Happy Birthday! 🎉</div>
+
+  <div id="bottom" class="cake-part"></div>
+  <div id="middle" class="cake-part"></div>
+  <div id="top" class="cake-part"></div>
+
+  <div class="candle">
+    <div class="flame"></div>
+  </div>
+
+</body>
+</html>
